@@ -205,4 +205,4 @@ Ensure the integration allows users to configure the predicted temperature thres
 ---
 
 ### **Conclusion**
-The `calculation.py` file is the heart of the Adaptive Cover integration, handling all the logic for determining cover positions. By extending the `ClimateCoverState` class, you can easily add new features like closing covers during winter to reduce thermal loss. Let me know if you need further assistance!
+The `calculation.py` file is the heart of the Adaptive Cover integration, handling all the logic for determining cover positions. By extending the `ClimateCoverState` class, you can easily add new features like closing covers during winter to reduce thermal loss.
